@@ -17,7 +17,7 @@ The product code is private. Architecture write-ups are on the [portfolio](https
 
 - **[Client Handoff](https://profiles.wordpress.org/ezekielapetu/)**: WordPress plugin, live on WordPress.org ([source](https://github.com/Apetuezekiel/handoff-wp))
 - **[tiergraph](https://www.npmjs.com/package/tiergraph)**: typed SaaS tier and feature gating, zero runtime dependencies
-- **[launchcheck](https://github.com/Apetuezekiel/launchcheck-)**: pre-launch QA CLI, 59 checks, exits non-zero to gate CI
+- **[launchcheck](https://github.com/Apetuezekiel/launchcheck)**: pre-launch QA CLI, 59 checks, exits non-zero to gate CI
 - Merged fix in [Twenty CRM](https://github.com/twentyhq/twenty/pull/20630)
 
 ### Stack
