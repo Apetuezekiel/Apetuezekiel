@@ -15,6 +15,7 @@ The product code is private. Architecture write-ups are on the [portfolio](https
 
 ### Public work
 
+- **[webhook-once](https://github.com/Apetuezekiel/webhook-once)**: verify Paystack and Flutterwave webhooks and process each event exactly once; Redis and Postgres stores, tested with 50 parallel deliveries
 - **[Client Handoff](https://profiles.wordpress.org/ezekielapetu/)**: WordPress plugin, live on WordPress.org ([source](https://github.com/Apetuezekiel/handoff-wp))
 - **[tiergraph](https://www.npmjs.com/package/tiergraph)**: typed SaaS tier and feature gating, zero runtime dependencies
 - **[launchcheck](https://github.com/Apetuezekiel/launchcheck)**: pre-launch QA CLI, 59 checks, exits non-zero to gate CI
